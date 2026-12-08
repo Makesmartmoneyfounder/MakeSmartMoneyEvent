@@ -199,6 +199,10 @@ html.no-reveal aside.notes{display:none}
 .opt span{font-size:31px;line-height:1.3;color:var(--ink)}
 
 /* beliefs */
+.ice-row{display:flex;gap:34px;align-items:center}.ice-row .bars{flex:1;min-width:0}
+.ice{width:200px;flex:none;text-align:center}.ice svg{width:200px;height:214px;display:block;overflow:visible;filter:drop-shadow(0 0 18px rgba(156,203,234,.35))}
+.ice-y{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:8px}
+.ice-row .barrow .bl .num{font-size:56px}
 .belief{display:grid;grid-template-columns:540px 1fr;gap:64px;align-items:center}
 .bq{font-family:Fraunces,serif;font-size:60px;line-height:1.12;margin-top:20px;position:relative;font-style:italic;font-weight:300}
 .bq .slash{position:absolute;left:-2%;top:52%;height:4px;width:104%;background:linear-gradient(90deg,var(--gold-hi),var(--red));transform:scaleX(0) rotate(-4deg);transform-origin:left;border-radius:4px;box-shadow:0 0 18px rgba(224,138,126,.6)}
@@ -684,10 +688,10 @@ html.no-reveal .car{transform:translateX(260px)}
     <div class="glass ico-card a"><svg class="ico lg"><use href="#i-eye"/></svg><div class="card-t" style="font-size:34px">Prise de conscience</div></div>
     <div class="glass ico-card a"><svg class="ico lg"><use href="#i-grid"/></svg><div class="card-t" style="font-size:34px">Une méthode</div></div>
     <div class="glass ico-card a"><svg class="ico lg"><use href="#i-scale"/></svg><div class="card-t" style="font-size:34px">Des principes pour évaluer les investissements</div></div>
-    <div class="glass ico-card hl a"><svg class="ico lg"><use href="#i-up"/></svg><div class="card-t" style="font-size:34px">Un plan d'action <em>immédiat</em></div></div>
+    <div class="glass ico-card hl a"><svg class="ico lg"><use href="#i-up"/></svg><div class="card-t" style="font-size:34px">Faire le <em style="white-space:nowrap">premier pas</em></div></div>
   </div>
   <p class="punch mt-l a" style="text-align:center">Pas seulement de la <em>théorie.</em></p>
-  <aside class="notes">Une plus grande conscience de votre situation économique, une méthode pour organiser l'argent, des principes pour évaluer un placement, un plan d'action que vous pourrez commencer à appliquer.</aside>
+  <aside class="notes">Une plus grande conscience de votre situation économique, une méthode pour organiser l'argent, des principes pour évaluer un placement, et l'envie de faire le premier pas, dès demain.</aside>
 </section>
 
 <!-- 06 QUESTION -->
@@ -765,7 +769,7 @@ html.no-reveal .car{transform:translateX(260px)}
   </div>
   <div class="grid2 mt-m" style="max-width:1200px">
     <div class="glass stat a" style="padding:24px 34px"><div class="lbl" style="margin:0 0 8px">Salaire net par mois</div><div class="num" style="font-size:92px"><span class="count" data-to="1800">1 800</span>&nbsp;€</div></div>
-    <div class="glass stat hl a" style="padding:24px 34px"><div class="lbl" style="margin:0 0 8px">Épargne en fin de mois</div><div class="num gold" style="font-size:92px"><span class="count" data-from="1800" data-to="100" data-dur="2.6" data-d="1">100</span>&nbsp;€</div></div>
+    <div class="glass stat hl a" style="padding:24px 34px"><div class="lbl" style="margin:0 0 8px">Reste en fin de mois</div><div class="num gold" style="font-size:92px"><span class="count" data-from="1800" data-to="100" data-dur="2.6" data-d="1">100</span>&nbsp;€</div></div>
   </div>
   <p class="punch mt-m fragment" style="font-size:48px">Est-ce qu'elle est <em>réellement</em> en train de construire quelque chose&nbsp;?</p>
   <p class="src">Personnage fictif</p>
@@ -952,15 +956,33 @@ html.no-reveal .car{transform:translateX(260px)}
     <div><div class="kicker a">Croyance 02 / 04</div><p class="bq a">« Investir, c'est trop risqué. »<span class="slash"></span></p></div>
     <div class="glass a">
       <div class="card-n">10 000 € qui dorment · 10 ans</div>
-      <div class="bars mt-m">
+      <div class="ice-row mt-m">
+      <div class="ice">
+        <svg viewBox="0 0 200 214" aria-hidden="true">
+          <defs><linearGradient id="iceG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF6FF" stop-opacity=".95"/><stop offset="1" stop-color="#9CCBEA" stop-opacity=".6"/></linearGradient></defs>
+          <ellipse id="iceP" cx="100" cy="200" rx="92" ry="11" fill="rgba(156,203,234,.28)"/>
+          <g id="iceC" transform="translate(100 198) scale(.66 .42) translate(-100 -198)">
+            <path d="M100 42 L162 72 L100 102 L38 72 Z" fill="#EAF6FF" fill-opacity=".9" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M38 72 L100 102 L100 198 L38 168 Z" fill="url(#iceG)" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M100 102 L162 72 L162 168 L100 198 Z" fill="#7FB3D9" fill-opacity=".55" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M52 92 L52 140 M62 98 L62 118" stroke="#fff" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
+            <path d="M78 64 L100 54" stroke="#fff" stroke-opacity=".9" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <path class="iceD" d="M150 160 q5 8 0 11 q-5 -3 0 -11z" fill="#BFE3F5" opacity="0"/>
+          <path class="iceD" d="M48 156 q5 8 0 11 q-5 -3 0 -11z" fill="#BFE3F5" opacity="0"/>
+        </svg>
+        <div class="ice-y">An <span id="iceY">10</span></div>
+      </div>
+      <div class="bars">
         <div class="barrow"><div class="bl"><span class="lbl">Aujourd'hui</span><span class="num">10 000&nbsp;€</span></div><div class="track"><i class="gold-bar" style="width:100%" data-grow="x" data-d=".5"></i></div></div>
         <div class="barrow"><div class="bl"><span class="lbl">Pouvoir d'achat</span><span class="num red">≈&nbsp;<span class="count" data-from="10000" data-to="8200" data-d="1.4" data-dur="2.4">8 200</span>&nbsp;€</span></div><div class="track"><span class="ghost"></span><i class="red-bar" id="infBar" style="width:82%"></i></div></div>
+      </div>
       </div>
     </div>
   </div>
   <div class="glass lesson long hl fragment mt-m"><span class="card-n">Leçon 02</span><p>Ne rien faire n'est pas « sans risque ». C'est simplement un <em>risque qu'on ne voit pas.</em> L'essentiel, c'est de choisir quels risques prendre, et avec quel argent.</p></div>
   <div class="sim">Simulation · inflation 2 %/an</div>
-  <aside class="notes">« Levez la main si vous pensez que le compte courant est le choix le plus sûr. » Le compte courant est utile pour le quotidien. Mais il y a un risque qu'on ne voit pas : l'inflation. 10 000 € sur le compte, prix +2 %/an : dans dix ans le solde affiche toujours 10 000, mais vous achetez ce qu'on achète aujourd'hui avec environ 8 200. Investir a ses risques, la valeur peut baisser, même beaucoup. Mais rester immobile n'est pas « sans risque ».</aside>
+  <aside class="notes">« Levez la main si vous pensez que le compte courant est le choix le plus sûr. » Le compte courant est utile pour le quotidien. Mais il y a un risque qu'on ne voit pas : l'inflation. 10 000 € sur le compte, prix +2 %/an : dans dix ans le solde affiche toujours 10 000, mais vous achetez ce qu'on achète aujourd'hui avec environ 8 200. [Le glaçon fond année après année : c'est votre pouvoir d'achat.] Investir a ses risques, la valeur peut baisser, même beaucoup. Mais rester immobile n'est pas « sans risque ».</aside>
 </section>
 
 <!-- 16 CROYANCE 3 -->
@@ -970,8 +992,8 @@ html.no-reveal .car{transform:translateX(260px)}
     <div class="glass a" style="padding:22px 28px"><svg class="chart" id="chCompound" viewBox="0 0 760 400"></svg></div>
   </div>
   <div class="glass lesson long hl fragment mt-s"><span class="card-n">Leçon 03</span><p>Si vous avez moins de 50 ans, vous n'avez pas besoin de grosses sommes. Ce qui compte, c'est la régularité, et surtout, <em>vous avez le temps de votre côté.</em> Le meilleur moment pour commencer, c'était hier&nbsp;!</p></div>
-  <div class="sim">Simulation · rendement hypothétique 7 %/an · inflation 2 %</div>
-  <aside class="notes">« Faut-il des milliers d'euros pour commencer ? » [Écouter.] 100 € par mois pendant 30 ans : 36 000 € versés. Avec un rendement hypothétique de 7 %, environ 122 000 €. Mais avec 2 % d'inflation, ça vaut environ 67 000 € d'aujourd'hui : presque le double de ce qui a été versé. Celui qui ne montre que le grand chiffre raconte la moitié de l'histoire. Et on ne commence pas par investir : d'abord une réserve et pas de dettes coûteuses. On y arrive.</aside>
+  <div class="sim">Simulation · rendement hypothétique 7 %/an</div>
+  <aside class="notes">« Faut-il des milliers d'euros pour commencer ? » [Écouter.] 100 € par mois pendant 30 ans : 36 000 € versés. Avec un rendement hypothétique de 7 %, environ 122 000 €. Et on ne commence pas par investir : d'abord une réserve et pas de dettes coûteuses. On y arrive.</aside>
 </section>
 
 <!-- 17 CROYANCE 4 -->
@@ -984,7 +1006,14 @@ html.no-reveal .car{transform:translateX(260px)}
     </div>
   </div>
   <div class="glass lesson long hl fragment mt-m"><span class="card-n">Leçon 04</span><p>Suivre les marchés au quotidien demande du temps et de l'expertise. Investir à long terme demande surtout <em>une stratégie et de la régularité.</em> Pas besoin de tout savoir pour commencer : juste assez pour faire le premier pas.</p></div>
-  <aside class="notes">« C'est intéressant, mais je travaille toute la journée. » Bonne nouvelle : bien gérer son argent ne demande pas de rester devant les graphiques. Qu'est-ce qui est plus fatigant : quelques heures pour construire une méthode, ou des années à décider au hasard ? Transition : « Combien ça vous coûte ? Pas ce que vous mettez de côté : ce que vous payez chaque année, souvent sans le savoir. »</aside>
+  <aside class="notes">« C'est intéressant, mais je travaille toute la journée. » Bonne nouvelle : bien gérer son argent ne demande pas de rester devant les graphiques. Qu'est-ce qui est plus fatigant : quelques heures pour construire une méthode, ou des années à décider au hasard ? </aside>
+</section>
+
+<!-- 17b AUTRES CROYANCES -->
+<section class="center" style="text-align:center">
+  <div class="kicker a" style="justify-content:center">À vous la parole</div>
+  <p class="hero-q split mt-m" style="text-align:center;font-size:84px">Et vous, avez-vous déjà entendu <em>d'autres fausses croyances&nbsp;?</em></p>
+  <aside class="notes">[Laisser la salle répondre, 2-3 exemples.] Transition : « Combien ça vous coûte ? Pas ce que vous mettez de côté : ce que vous payez chaque année, souvent sans le savoir. »</aside>
 </section>
 
 <!-- 18 TEST DES COÛTS -->
@@ -1037,7 +1066,7 @@ html.no-reveal .car{transform:translateX(260px)}
   <div class="row mt-m" style="gap:80px;align-items:center">
     <div style="flex:1">
       <div class="num gold a" style="font-size:170px;line-height:1"><span class="count" data-to="97.65" data-dec="2" data-d=".8" data-dur="2.6">97,65</span>&nbsp;%</div>
-      <p class="punch a" style="font-size:44px;margin-top:16px">des fonds actions mondiales en euros<br><em>battus par leur indice</em> sur 10 ans.</p>
+      <p class="punch a" style="font-size:40px;line-height:1.3;margin-top:16px;max-width:820px">des fonds d'investissement qui ont rapporté moins que <em>leur indice boursier mondial de référence</em> sur 10&nbsp;ans.</p>
       <p class="punch fragment mt-m" style="font-size:52px">Payer plus. <em>Obtenir moins.</em></p>
     </div>
     <div class="glass a" style="padding:32px"><div class="grid100" id="grid100"></div><div class="lbl mt-s" style="text-align:center">98 sur 100</div></div>
@@ -1526,10 +1555,9 @@ html.no-reveal .car{transform:translateX(260px)}
     el('text',{x:500,y:392,'text-anchor':'end',fill:'rgba(243,238,227,.45)','font-size':16},s).textContent='an 30';
     el('path',{d:d(cap)+' L'+X(30)+' '+Y(0)+' L'+X(0)+' '+Y(0)+'Z',fill:'rgba(212,175,97,.12)'},s);
     el('path',{d:d(ver),fill:'none',stroke:'rgba(243,238,227,.45)','stroke-width':2.5,class:'draw','data-d':'.3'},s);
-    el('path',{d:d(real),fill:'none',stroke:'#F3EEE3','stroke-width':2.5,class:'draw','data-d':'.7'},s);
-    el('path',{d:d(cap),fill:'none',stroke:'#D4AF61','stroke-width':4,class:'draw','data-d':'.5','data-dur':'2.4'},s);
+        el('path',{d:d(cap),fill:'none',stroke:'#D4AF61','stroke-width':4,class:'draw','data-d':'.5','data-dur':'2.4'},s);
     var lab=function(y,big,small,c){el('text',{x:516,y:y,fill:c,'font-family':'Fraunces','font-size':32},s).textContent=big;el('text',{x:516,y:y+24,fill:'rgba(243,238,227,.55)','font-size':16},s).textContent=small};
-    lab(Y(122000)+10,'≈ 122 000 €','capital à 7 %/an','#F2DCA0');lab(Y(67000)+10,'≈ 67 000 €','en euros d’aujourd’hui','#F3EEE3');lab(Y(36000)+10,'36 000 €','versés','rgba(243,238,227,.7)');
+    lab(Y(122000)+10,'≈ 122 000 €','capital à 7 %/an','#F2DCA0');lab(Y(36000)+10,'36 000 €','versés','rgba(243,238,227,.7)');
   })();
   (function(){var s=$('#chFees');if(!s)return;
     var X=function(t){return 50+t/30*520},Y=function(v){return 380-v/760000*340};
@@ -1578,7 +1606,11 @@ html.no-reveal .car{transform:translateX(260px)}
   var FX={
     gauge:function(){G.fromTo('#gArc',{strokeDashoffset:1068.1},{strokeDashoffset:875.8,duration:2.2,delay:.4,ease:'power2.out'});G.fromTo($$('#people svg'),{opacity:0,y:30},{opacity:1,y:0,duration:.7,stagger:.15,delay:.8,ease:'back.out(2)'})},
     half:function(){G.fromTo('#halfArc',{strokeDashoffset:414.7},{strokeDashoffset:207.3,duration:1.8,delay:.8,ease:'power2.out'})},
-    inflation:function(){G.fromTo('#infBar',{width:'100%'},{width:'82%',duration:2.4,delay:1.4,ease:'power2.inOut'})},
+    inflation:function(){G.fromTo('#infBar',{width:'100%'},{width:'82%',duration:2.4,delay:1.4,ease:'power2.inOut'});
+      G.fromTo('#iceC',{scaleX:1,scaleY:1},{scaleX:.66,scaleY:.42,svgOrigin:'100 198',duration:2.4,delay:1.4,ease:'power1.inOut'});
+      G.fromTo('#iceP',{scaleX:.25,scaleY:.4,opacity:.3},{scaleX:1,scaleY:1,opacity:1,svgOrigin:'100 200',duration:2.4,delay:1.4,ease:'power1.inOut'});
+      G.fromTo($$('.iceD'),{y:-6,opacity:0},{y:24,opacity:0,keyframes:{opacity:[0,1,1,0]},duration:.7,stagger:.35,repeat:2,delay:1.6,ease:'power1.in'});
+      var o={v:0},y=$('#iceY');G.to(o,{v:10,duration:2.4,delay:1.4,ease:'power1.inOut',onStart:function(){y.textContent='0'},onUpdate:function(){y.textContent=Math.round(o.v)}})},
     spiva:function(){G.fromTo($$('#grid100 i'),{opacity:0,scale:.2},{opacity:1,scale:1,duration:.5,ease:'back.out(2)',stagger:{each:.014,from:'random'},delay:.6});G.fromTo($$('#grid100 i.win'),{boxShadow:'0 0 0 rgba(212,175,97,0)'},{boxShadow:'0 0 34px rgba(212,175,97,1)',duration:.8,delay:2.4,repeat:3,yoyo:true})},
     days:function(){G.fromTo($$('#days365 i'),{opacity:0,scale:0},{opacity:1,scale:1,duration:.25,stagger:.008,delay:.8});G.fromTo($$('#days8 i'),{opacity:0,scale:0},{opacity:1,scale:1,duration:.6,ease:'back.out(3)',stagger:.2,delay:1.2})},
     ef:function(){var o={v:0},m=$('#efM');G.fromTo('#efBar',{width:'0%'},{width:'100%',duration:3.2,delay:1,ease:'power1.inOut'});G.to(o,{v:26,duration:3.2,delay:1,ease:'power1.inOut',onUpdate:function(){m.textContent=Math.round(o.v)}})},
